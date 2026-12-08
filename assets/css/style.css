@@ -1,3 +1,12 @@
+a {
+    color: var(background-color);
+    text-decoration: none;
+    transition: all .2s linear;
+}
+a:hover,a.active {
+    text-decoration: underline;
+    opacity: .75;
+}
 body {
     background-color: aliceblue;
     font-family: Open Sans;

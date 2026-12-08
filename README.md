@@ -1,2 +1,2 @@
-# Main Page Project
-i have no idea tbh
+# DGF Site - Nekoweb Exclusive
+hi, some stuff are not available please check the nekoweb instance kthxbai lulz

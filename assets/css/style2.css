@@ -1,0 +1,41 @@
+a {
+    color: var(background-color);
+    text-decoration: none;
+    transition: all .2s linear;
+}
+a:hover,a.active {
+    text-decoration: underline;
+    opacity: .75;
+}
+body {
+    background-color: aliceblue;
+    font-family: Open Sans;
+}
+p, h3 {
+    text-align: left;
+}
+img.wrap {
+    max-width: 10%;
+    margin-right: 22px;
+    margin-left: 0px;
+}
+img.align-right {
+    float: right;
+    margin-left: 22px;
+}
+img.align-left {
+    float: left;
+    margin-right: 22px;
+}
+.footer {
+    position: fixed;
+    display: block;
+    padding: 10px;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background-color: lightslategray;
+    color: whitesmoke;
+}
+
