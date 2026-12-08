@@ -1,2 +1,2 @@
-# Main Page Project
-i have no idea tbh
+# Legacy Main Page Project
+Site moved to nekoweb.
